@@ -7,10 +7,10 @@ class Solution {
 
         while(i < n) {
             if(hamsters.charAt(i) == 'H') {
-                if(i +1 < n && hamsters.charAt(i+1) == '.') {
+                if(i+1 < n && hamsters.charAt(i+1) == '.') {
                     count++;
                     i += 3;
-                }else if(i-1 >= 0 && hamsters.charAt(i-1) == '.') {
+                }else if( i-1 >= 0 && hamsters.charAt(i-1) == '.') {
                     count++;
                     i++;
                 }else{
